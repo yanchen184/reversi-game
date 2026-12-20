@@ -1,0 +1,65 @@
+{
+  "project": "firefox-mobile",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "entry": "card",
+  "accountKey": "b",
+  "lobby": "https://game.yanchen.app",
+  "game": "https://reversi.yanchen.app",
+  "at": "2026-12-20T14:52:43.808Z",
+  "checks": {
+    "login": {
+      "lobbyNameMatchesAccount": true
+    },
+    "card": {
+      "status": "可遊玩"
+    },
+    "entry": {
+      "url": "https://reversi.yanchen.app/",
+      "rootRendered": true,
+      "scripts": [
+        "/assets/index-9YI5nkws.js"
+      ]
+    },
+    "lobbyVsComputer": {
+      "difficulty": "hell",
+      "clickedMoves": 30,
+      "moveResponse": {
+        "count": 30,
+        "minMs": 235,
+        "medianMs": 270,
+        "maxMs": 370
+      },
+      "pieces": {
+        "black": 8,
+        "white": 56
+      },
+      "outcome": "loss",
+      "resultText": "電腦獲勝"
+    },
+    "localVsComputer": {
+      "pieces": {
+        "black": 24,
+        "white": 40
+      },
+      "plies": 60,
+      "skips": 0
+    },
+    "localTwoPlayers": {
+      "pieces": {
+        "black": 19,
+        "white": 45
+      },
+      "plies": 60,
+      "skips": 4
+    },
+    "logout": {
+      "lobbySessionUser": null,
+      "lobbyShowsLogin": true
+    }
+  },
+  "errors": [],
+  "cancelledOnNavigation": 0
+}
