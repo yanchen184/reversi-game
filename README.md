@@ -12,9 +12,9 @@
 
 正式站實機錄影，對手為電腦。播放頁：<https://html.yanchen.app/reversi-videos/>
 
-| 宣傳片（0:56） | 驗收片（1:20） |
-|---|---|
-| [![宣傳片](public/media/reversi-promo.jpg)](https://reversi.yanchen.app/media/reversi-promo.mp4) | [![驗收片](public/media/reversi-acceptance.jpg)](https://reversi.yanchen.app/media/reversi-acceptance.mp4) |
+| 宣傳片（0:56） | 驗收片・桌機（0:40） | 驗收片・手機（0:42） |
+|---|---|---|
+| [![宣傳片](public/media/reversi-promo.jpg)](https://reversi.yanchen.app/media/reversi-promo.mp4) | [![驗收片桌機](public/media/reversi-acceptance.jpg)](https://reversi.yanchen.app/media/reversi-acceptance.mp4) | [![驗收片手機](public/media/reversi-acceptance-mobile.jpg)](https://reversi.yanchen.app/media/reversi-acceptance-mobile.mp4) |
 
 審查結果與待修清單見 [docs/acceptance.md 第 5 節](docs/acceptance.md#5-影片vdd)。
 

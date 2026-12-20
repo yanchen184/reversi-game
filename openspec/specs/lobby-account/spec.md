@@ -127,7 +127,7 @@
 | 地獄難度耗時 | `roundtrip.json` 的 `hellInWorker`（wrangler dev 本機 workerd） | 29 步，中位數 50 ms、最長 162 ms（含網路與驗票）；Cloudflare 上的 CPU 時間未量測 |
 | Worker 打包 | `npx wrangler deploy --config server/wrangler.toml --dry-run` | 通過 |
 | 未設定服務端時不變 | `npm run e2e` | 25 項通過 |
-| PROD-UI 正式網站 | `npm run test:prod`（`tests/prod/`，桌機 1440、手機 390，`ENTRY=card`），截圖與 `acceptance.json`（不含 email，登入截圖遮住 email 欄）在 `docs/screenshots/acceptance/prod/<desktop\|mobile>/` | 2026-12-08 正式站通過：Worker `reversi` 版本 `d4b4d6e6`（v1.1.0）；桌機 30 手、手機 31 手，每步回應中位數 186 ms、199 ms；地獄 29 手中位數 216 ms、最長 697 ms；重新整理後戰績仍在；2026-12-09 Worker 版本 `5f5e5e37` 起，重新整理後不再顯示上一局結果卡，改顯示開局前預覽 |
+| PROD-UI 正式網站 | `LIVE_ACCOUNTS_FILE=<repo 外帳號檔> SCREENSHOT_DIR=<輸出資料夾> npm run test:prod`（`tests/prod/`，chromium、firefox、webkit 各桌機 1440、手機 390，`ENTRY=card`；每組下完大廳對電腦、本機對電腦、本機雙人三局再登出），截圖 01～08 與 `acceptance.json`（只記帳號代號，截圖遮住 email 與暱稱）在 `docs/screenshots/acceptance/prod/<瀏覽器>-<desktop\|mobile>/`；`PROD_VIDEO=1` 時另錄每頁影片並加字幕、遮帳號 | 2026-12-20 正式站 6/6 通過，正式站 bundle 與 main 相同（v1.1.1）：18 局都下到結算，大廳局 30–31 手、每步回應中位數 231–358 ms，console 錯誤與失敗請求 0，登出後 `/api/session` user 為 null。2026-12-08 地獄 29 手中位數 216 ms、最長 697 ms；重新整理後戰績仍在 |
 
 - 過期票證只有單元測試。
 - `test:lobby` 需要 game-lobby 原始碼（`LOBBY_DIR`），不在 PR CI 內。
