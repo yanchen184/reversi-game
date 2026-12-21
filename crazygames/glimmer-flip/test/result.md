@@ -1,16 +1,16 @@
 # glimmer-flip verification
 
-Run at: 2026-12-21T16:23:20.862Z
+Run at: 2026-12-21T19:39:02.567Z
 Result: 54/54 passed
 
 - PASS zip has index.html at its root
-- PASS zip within CrazyGames limits (<=1500 files, <=250 MB) — 5 files, 208 KB
+- PASS zip within CrazyGames limits (<=1500 files, <=250 MB) — 20 files, 929 KB
 - PASS index.html uses relative asset paths only
 - PASS SDK runs in local mode
 - PASS hub in English — Glimmer Flip /  / Flip the forest to sunlight, one stone at a time.
 - PASS one click from the hub reaches the board
 - PASS gameplay start sent when the match opens
-- PASS initial download before first gameplay start <= 20 MB — 203 KB in 4 requests
+- PASS initial download before first gameplay start <= 20 MB — 456 KB in 6 requests
 - PASS tutorial shows inside the first match
 - PASS tutorial can be skipped
 - PASS Hint requests a rewarded ad
@@ -29,7 +29,7 @@ Result: 54/54 passed
 - PASS rewarded: audio silent during ad — {"contexts":["suspended"],"media":[]}
 - PASS rewarded: UI unblocked after ad
 - PASS Undo rewinds the last move
-- PASS first ladder match is won — 30 player moves; You 44 Pip 20
+- PASS first ladder match is won — 30 player moves; You 41 Pip 23
 - PASS gameplay stop sent on the result screen
 - PASS happytime sent on a win
 - PASS result screen in English
@@ -61,17 +61,17 @@ Result: 54/54 passed
 Blocked external requests: 0
 Page errors: 0
 Console errors: 0
-Initial download before first gameplay start: game files 203 KB in 4 requests, SDK 29.4 KB
+Initial download before first gameplay start: game files 456 KB in 6 requests, SDK 29.4 KB
 SDK events (desktop run):
-  - 0.4s game loading start
-  - 0.4s game loading stop
-  - 2.0s gameplay start
-  - 3.6s rewarded ad
-  - 54.0s rewarded ad
-  - 81.6s gameplay stop
-  - 81.6s happytime
-  - 82.6s midgame ad
-  - 87.6s gameplay start
-  - 88.1s gameplay stop
-  - 89.0s game loading start
-  - 89.0s game loading stop
+  - 0.5s game loading start
+  - 0.5s game loading stop
+  - 3.6s gameplay start
+  - 6.1s rewarded ad
+  - 56.4s rewarded ad
+  - 86.1s gameplay stop
+  - 86.1s happytime
+  - 87.6s midgame ad
+  - 92.6s gameplay start
+  - 93.1s gameplay stop
+  - 94.2s game loading start
+  - 94.2s game loading stop

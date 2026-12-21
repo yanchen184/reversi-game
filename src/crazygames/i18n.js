@@ -48,6 +48,7 @@ const STRINGS = {
   goalWin: { en: 'Win a ladder match', zh: '贏一場段位賽' },
   goalPuzzle: { en: 'Solve a puzzle', zh: '解開一題殘局' },
   goalCorner: { en: 'Take 2 corners in one match', zh: '一局拿下 2 個角' },
+  cornerTaken: { en: 'Corner!', zh: '搶到角！' },
   goalReward: { en: '+1 ★ each', zh: '每項 +1 ★' },
   dailyNew: { en: 'New goals every day', zh: '每天換新目標' },
   equip: { en: 'Use', zh: '使用' },

@@ -1,8 +1,9 @@
 import { useEffect, useRef } from 'react';
 import { t } from '../i18n.js';
+import Avatar from './Avatar.jsx';
 
-/** End-of-match overlay. result.stars is set for ladder matches. */
-export default function ResultPanel({ result, onContinue, onRetry, onExit }) {
+/** End-of-match overlay. result.stars is set for ladder matches; rival is the match setup. */
+export default function ResultPanel({ result, rival, onContinue, onRetry, onExit }) {
   const primary = useRef(null);
   useEffect(() => { primary.current?.focus(); }, []);
   const puzzle = result.kind !== 'ladder';
@@ -14,6 +15,12 @@ export default function ResultPanel({ result, onContinue, onRetry, onExit }) {
   return (
     <div className="cg-result-backdrop">
       <div className={`cg-result ${result.win ? 'won' : 'lost'}`} role="dialog" aria-label={heading} data-testid="result">
+        {rival && (
+          <div className="cg-result-rival">
+            <Avatar id={rival.portrait} emoji={rival.avatar} size="lg" />
+            <span className="cg-result-vs">{rival.title}</span>
+          </div>
+        )}
         <h2>{heading}</h2>
         <div className="cg-result-score">{t('score', { a: result.mine, b: result.theirs })}</div>
         {typeof result.stars === 'number' && (

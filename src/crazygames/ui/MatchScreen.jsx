@@ -1,16 +1,18 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { getValidMoves } from '../../utils/gameUtils.js';
 import {
-  PLAYER, RIVAL, startMatch, playMove, undoMove, rivalMove, hintMove, scoreOf, cornersOwned,
+  PLAYER, RIVAL, startMatch, playMove, undoMove, rivalMove, hintMove, scoreOf, cornersOwned, isCorner,
 } from '../engine/match.js';
 import { t, pickText } from '../i18n.js';
 import { bridge, showRewarded, rewardedCooldownLeft, isMobileDevice } from '../platform.js';
 import { sfx } from '../sound.js';
+import Avatar from './Avatar.jsx';
 import BoardView from './BoardView.jsx';
 import ResultPanel from './ResultPanel.jsx';
 import Tutorial from './Tutorial.jsx';
 
 const RIVAL_DELAY_MS = 520;
+const CORNER_FX_MS = 1100;
 const DIRS = { ArrowUp: [-1, 0], ArrowDown: [1, 0], ArrowLeft: [0, -1], ArrowRight: [0, 1] };
 
 /**
@@ -25,6 +27,7 @@ export default function MatchScreen({ setup, tutorial, onTutorialDone, onResult,
   const [notice, setNotice] = useState('');
   const [cursor, setCursor] = useState(null);
   const [result, setResult] = useState(null);
+  const [cornerFx, setCornerFx] = useState(null);
   const [now, setNow] = useState(() => Date.now());
   const reported = useRef(false);
 
@@ -55,11 +58,23 @@ export default function MatchScreen({ setup, tutorial, onTutorialDone, onResult,
     const id = setTimeout(() => {
       const mv = rivalMove(state.board, setup.level);
       if (!mv) return;
-      sfx.moon();
       setState((s) => playMove(s, mv.row, mv.col));
     }, RIVAL_DELAY_MS);
     return () => clearTimeout(id);
   }, [state.turn, state.board, state.over, setup.level]);
+
+  useEffect(() => {
+    const mv = state.lastMove;
+    if (!mv) return undefined;
+    const mine = mv.by === PLAYER;
+    if (mine) sfx.place(); else sfx.moon();
+    sfx.flip(state.flipped.length, mine);
+    if (!isCorner(mv.row, mv.col, state.board.length)) return undefined;
+    sfx.corner(mine);
+    setCornerFx({ row: mv.row, col: mv.col, mine, id: state.ply });
+    const id = setTimeout(() => setCornerFx(null), CORNER_FX_MS);
+    return () => clearTimeout(id);
+  }, [state.lastMove, state.flipped, state.board.length, state.ply]);
 
   useEffect(() => {
     if (!state.over || reported.current) return;
@@ -84,9 +99,7 @@ export default function MatchScreen({ setup, tutorial, onTutorialDone, onResult,
     setHint(null);
     setNotice('');
     setState((s) => {
-      const next = playMove(s, r, c);
-      if (next !== s) { sfx.place(); sfx.flip(next.flipped.length); }
-      return next;
+      return playMove(s, r, c);
     });
   }, [playerTurn, busy]);
 
@@ -165,6 +178,8 @@ export default function MatchScreen({ setup, tutorial, onTutorialDone, onResult,
           hint={hint}
           lastMove={state.lastMove}
           flipped={state.flipped}
+          moveId={state.ply}
+          cornerFx={cornerFx}
           cursor={cursor}
           interactive={playerTurn && !busy}
           onCell={place}
@@ -174,7 +189,7 @@ export default function MatchScreen({ setup, tutorial, onTutorialDone, onResult,
         <div className="cg-side-top">
           <button type="button" className="cg-btn ghost small" onClick={onExit} data-testid="btn-menu">← {t('menu')}</button>
           <div className="cg-rival">
-            <span className="cg-avatar" aria-hidden="true">{setup.avatar}</span>
+            <Avatar id={setup.portrait} emoji={setup.avatar} />
             <div>
               <div className="cg-rival-name">{setup.title}</div>
               {setup.line && <div className="cg-rival-line">“{pickText(setup.line)}”</div>}
@@ -198,7 +213,7 @@ export default function MatchScreen({ setup, tutorial, onTutorialDone, onResult,
         </div>
         <div className="cg-keys">{isMobileDevice() ? t('keysTouch') : t('keysDesktop')}</div>
       </aside>
-      {result && <ResultPanel result={result} onContinue={onContinue} onRetry={onRetry} onExit={onExit} />}
+      {result && <ResultPanel result={result} rival={setup} onContinue={onContinue} onRetry={onRetry} onExit={onExit} />}
     </div>
   );
 }

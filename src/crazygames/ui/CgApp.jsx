@@ -13,13 +13,13 @@ import { setPlayerMuted, setPlatformMuted, unlockAudio, sfx } from '../sound.js'
 import MatchScreen from './MatchScreen.jsx';
 import { Hub, LadderScreen, PuzzleScreen, StonesScreen } from './Screens.jsx';
 
-const MOON = { avatar: '🌙', line: null };
+const MOON = { avatar: '🌙', portrait: 'warden', line: null };
 
 function ladderSetup(index) {
   const o = OPPONENTS[index];
   return {
     kind: 'ladder', index, board: parseLayout(ARENAS[o.arena]), level: o.ai,
-    title: pickText(o.name), short: pickText(o.name).split(' ')[0], avatar: o.avatar, line: o.line,
+    title: pickText(o.name), short: pickText(o.name).split(' ')[0], avatar: o.avatar, portrait: o.id, line: o.line,
   };
 }
 
