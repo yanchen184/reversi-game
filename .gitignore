@@ -11,6 +11,8 @@
 # production
 /build
 /build-worker
+/dist-crazygames
+/.work
 .wrangler/
 
 # misc

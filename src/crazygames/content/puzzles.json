@@ -1,0 +1,1434 @@
+{
+ "trail": [
+  {
+   "id": "p1",
+   "layout": [
+    "W#WWWW#B",
+    "#WB.WWB#",
+    "WWWWWBBW",
+    "W.WWBBBW",
+    "WW.BWBBW",
+    "..WWBWBW",
+    "#.WWWBW#",
+    ".#WWBW#W"
+   ],
+   "empties": 7,
+   "best": 9,
+   "choices": 5,
+   "winning": 1
+  },
+  {
+   "id": "p2",
+   "layout": [
+    "BBB.BBBB",
+    ".BWWWW.B",
+    "..BWBB.B",
+    "B.BBBBBB",
+    "BBWBBWBB",
+    "BWBBBBBB",
+    "BWWBW.BB",
+    "BWWWWWWB"
+   ],
+   "empties": 8,
+   "best": 6,
+   "choices": 5,
+   "winning": 2
+  },
+  {
+   "id": "p3",
+   "layout": [
+    "W.W..WWW",
+    "W#.WBB#B",
+    "WWWWWBBB",
+    "WWWBWWBB",
+    "W.WBBW.B",
+    "WWWBWBBB",
+    "W#.W.B#B",
+    "W.WWWWWW"
+   ],
+   "empties": 9,
+   "best": 2,
+   "choices": 5,
+   "winning": 2
+  },
+  {
+   "id": "p4",
+   "layout": [
+    ".BBBBBB.",
+    ".WWWWBBB",
+    "BB#WB#BB",
+    "BBBWBBWB",
+    "BBBBBBB.",
+    "BB#WB#W.",
+    "B.WWWW..",
+    ".WWWWWW."
+   ],
+   "empties": 10,
+   "best": 36,
+   "choices": 3,
+   "winning": 2
+  },
+  {
+   "id": "p5",
+   "layout": [
+    "##WWBB##",
+    "#BWW.BB#",
+    "BBBWWBBB",
+    ".BWWWW..",
+    "..BWWBBB",
+    "..BBWWBB",
+    "#B.BB.B#",
+    "##BWWB##"
+   ],
+   "empties": 10,
+   "best": 10,
+   "choices": 3,
+   "winning": 2
+  },
+  {
+   "id": "p6",
+   "layout": [
+    "##W..B##",
+    "#WWBBBB#",
+    "..WWWWWB",
+    ".WBBBWB.",
+    ".BWBWBBB",
+    "BBBWBBBB",
+    "#BBB.BB#",
+    "##B..B##"
+   ],
+   "empties": 10,
+   "best": 18,
+   "choices": 4,
+   "winning": 2
+  },
+  {
+   "id": "p7",
+   "layout": [
+    "##BWWW##",
+    "#BBBBWB#",
+    "BBWBBWBB",
+    "BWBWBBBB",
+    "WWWBBBB.",
+    "BWWWWW..",
+    "#....WW#",
+    "##...W##"
+   ],
+   "empties": 10,
+   "best": 6,
+   "choices": 5,
+   "winning": 2
+  },
+  {
+   "id": "p8",
+   "layout": [
+    ".BBBBB..",
+    "BWWWBB..",
+    "BW#BW#WB",
+    "BWWBBWWB",
+    "BWWWWWWB",
+    "B.#WW#BB",
+    "BBBWBB.B",
+    "B.WWBW.."
+   ],
+   "empties": 10,
+   "best": 33,
+   "choices": 5,
+   "winning": 2
+  },
+  {
+   "id": "p9",
+   "layout": [
+    "##B.BB##",
+    "#BB.BBB#",
+    "B.BWBWBB",
+    ".BWWBWW.",
+    "..BWBWW.",
+    "BBBWWWWW",
+    "#BBWBBB#",
+    "##B..B##"
+   ],
+   "empties": 10,
+   "best": 2,
+   "choices": 5,
+   "winning": 2
+  },
+  {
+   "id": "p10",
+   "layout": [
+    "##BWWB##",
+    "#BBWWBB#",
+    "BBBWWBBB",
+    ".BBWBBB.",
+    "B.BWBBB.",
+    "..WWBWBB",
+    "#W.W.WB#",
+    "##.W.W##"
+   ],
+   "empties": 10,
+   "best": 6,
+   "choices": 5,
+   "winning": 2
+  },
+  {
+   "id": "p11",
+   "layout": [
+    "##BWWB##",
+    "#BBWWBB#",
+    "BBWWWWBB",
+    "BBBBWBBB",
+    "..BWWW..",
+    ".BBBWB..",
+    "#WWWW.B#",
+    "##W.W.##"
+   ],
+   "empties": 10,
+   "best": 6,
+   "choices": 5,
+   "winning": 2
+  },
+  {
+   "id": "p12",
+   "layout": [
+    "##WBBB##",
+    "#WWBBBW#",
+    "WWBBBBWW",
+    "WWWBWBWW",
+    "..BBWWWW",
+    "..WBWW.B",
+    "#W..WWW#",
+    "##...W##"
+   ],
+   "empties": 10,
+   "best": 2,
+   "choices": 6,
+   "winning": 2
+  },
+  {
+   "id": "p13",
+   "layout": [
+    "##BB..##",
+    "#BBB.BW#",
+    "WBWBBBBW",
+    "B.WBWB.B",
+    "BBBWWB..",
+    "BBBWWB.W",
+    "#BBW..W#",
+    "##BWWW##"
+   ],
+   "empties": 10,
+   "best": 2,
+   "choices": 3,
+   "winning": 1
+  },
+  {
+   "id": "p14",
+   "layout": [
+    "..WWWW..",
+    "..WWWWWW",
+    "BB#WW#WW",
+    "BBBWBWBW",
+    "BBWBWBBW",
+    "BW#BB#BW",
+    "W.BBBBBW",
+    ".BBBBB.."
+   ],
+   "empties": 10,
+   "best": 11,
+   "choices": 4,
+   "winning": 1
+  },
+  {
+   "id": "p15",
+   "layout": [
+    "##BBWB##",
+    "#BBWWWB#",
+    "BBWBWBBB",
+    "BWWWW.B.",
+    "BWBBW..B",
+    "WWBBWW..",
+    "#WBB..W#",
+    "##BB..##"
+   ],
+   "empties": 10,
+   "best": 2,
+   "choices": 4,
+   "winning": 1
+  },
+  {
+   "id": "p16",
+   "layout": [
+    ".WWWWWWW",
+    "..WBBBBB",
+    "BB#WW#BB",
+    "BBBWWBWB",
+    "BBWBBWWB",
+    "BB#WB#WW",
+    "B.BBWW..",
+    "..WWWW.."
+   ],
+   "empties": 10,
+   "best": 8,
+   "choices": 4,
+   "winning": 1
+  },
+  {
+   "id": "p17",
+   "layout": [
+    "##W..W##",
+    "#BBB.W.#",
+    "BWBBBWWW",
+    ".BBBWBWW",
+    "..BWBWWW",
+    "WWWWWWWB",
+    "#WBB.BB#",
+    "##B..B##"
+   ],
+   "empties": 10,
+   "best": 2,
+   "choices": 5,
+   "winning": 1
+  },
+  {
+   "id": "p18",
+   "layout": [
+    "..BWWWW.",
+    "BBBBWWW.",
+    "BB#BW#WB",
+    ".BBBWBWB",
+    "WBBBWBWB",
+    "WW#BW#WB",
+    "W.WBWWWB",
+    "..WWWW.."
+   ],
+   "empties": 10,
+   "best": 29,
+   "choices": 5,
+   "winning": 1
+  },
+  {
+   "id": "p19",
+   "layout": [
+    "..WWWWW.",
+    ".BBBBBBW",
+    "WB#BW#BW",
+    "BBBBBWBW",
+    "BBBBBBWW",
+    "WB#WB#WW",
+    ".WWWWWW.",
+    "..BBBB.."
+   ],
+   "empties": 10,
+   "best": 4,
+   "choices": 5,
+   "winning": 1
+  },
+  {
+   "id": "p20",
+   "layout": [
+    ".BBBBB..",
+    "W.BBWW..",
+    "WB#BB#WW",
+    "WBBWBBWW",
+    "WWWBWWBW",
+    "WW#BW#WW",
+    "W.BWBB.W",
+    ".BBBBBB."
+   ],
+   "empties": 10,
+   "best": 2,
+   "choices": 5,
+   "winning": 1
+  },
+  {
+   "id": "p21",
+   "layout": [
+    "..BBWB..",
+    "W.BBWW.B",
+    "WW#BW#WB",
+    "WWWWWWWW",
+    "WBBBBBWB",
+    "WB#WB#W.",
+    "WBBBWW.W",
+    "WWBBWB.."
+   ],
+   "empties": 10,
+   "best": 2,
+   "choices": 6,
+   "winning": 1
+  },
+  {
+   "id": "p22",
+   "layout": [
+    "##WWWW##",
+    "#WWW.WB#",
+    "WWWWBWBB",
+    ".BBWBWBB",
+    "...WBW.B",
+    "WWWWBW..",
+    "#W.BWW.#",
+    "##BBBW##"
+   ],
+   "empties": 10,
+   "best": 4,
+   "choices": 7,
+   "winning": 1
+  },
+  {
+   "id": "p23",
+   "layout": [
+    "##WWW.##",
+    "#BWW..B#",
+    "BBWWWBBB",
+    ".BWBBWW.",
+    ".WWWBW..",
+    "WWWBBBWW",
+    "#WWBBBB#",
+    "##B..B##"
+   ],
+   "empties": 10,
+   "best": 24,
+   "choices": 7,
+   "winning": 1
+  },
+  {
+   "id": "p24",
+   "layout": [
+    "##BBBW##",
+    "#.B.BWW#",
+    "BBBWWWWW",
+    "..WBWWWB",
+    ".W.WBWWB",
+    "W.WWBBBB",
+    "#.WWBBB#",
+    "##..BB##"
+   ],
+   "empties": 10,
+   "best": 2,
+   "choices": 8,
+   "winning": 1
+  }
+ ],
+ "daily": [
+  {
+   "id": "d1",
+   "layout": [
+    ".WWWWWW.",
+    "BWWWBBBB",
+    "BW#WW#BB",
+    "BWBWBWWB",
+    ".WWBBWWB",
+    "WW#BB#WB",
+    "..WWBB.B",
+    ".WWW.B.."
+   ],
+   "empties": 10,
+   "best": 14,
+   "choices": 4,
+   "winning": 2
+  },
+  {
+   "id": "d2",
+   "layout": [
+    "BBBBB..W",
+    "BBBB.W.W",
+    "B.BBBB.W",
+    "BBBWBBWW",
+    "BBWWWBWW",
+    "BWBBWWBW",
+    "WWW.BW.W",
+    "BBBBBBBB"
+   ],
+   "empties": 8,
+   "best": 4,
+   "choices": 5,
+   "winning": 2
+  },
+  {
+   "id": "d3",
+   "layout": [
+    "##B..B##",
+    "#BBB.B.#",
+    "WWWWWWWW",
+    "BBBWBB..",
+    "B.WWB.B.",
+    "BBBWBW.B",
+    "#BWWWWB#",
+    "##BWWW##"
+   ],
+   "empties": 10,
+   "best": 2,
+   "choices": 5,
+   "winning": 1
+  },
+  {
+   "id": "d4",
+   "layout": [
+    "BBBBWB.B",
+    "B.BB.W.B",
+    "BWBBWBWB",
+    "B.WWBBBB",
+    "BWWWWBBB",
+    "BWBWBB.B",
+    "BWW.BBB.",
+    "BWWWWWWB"
+   ],
+   "empties": 8,
+   "best": 22,
+   "choices": 5,
+   "winning": 2
+  },
+  {
+   "id": "d5",
+   "layout": [
+    ".BBBBB..",
+    "WBBWBB..",
+    "WB#BW#BW",
+    "WBWWBBBB",
+    "WBBWBBWB",
+    "WB#BW#WW",
+    "W.BBBBW.",
+    ".BBBBB.."
+   ],
+   "empties": 10,
+   "best": 30,
+   "choices": 3,
+   "winning": 1
+  },
+  {
+   "id": "d6",
+   "layout": [
+    "##W..B##",
+    "#BBB..B#",
+    "BBBBBW.B",
+    "BBWBWWWW",
+    "BWBBWBWW",
+    "W.WBWWBW",
+    "#WW.W.W#",
+    "##W..W##"
+   ],
+   "empties": 10,
+   "best": 4,
+   "choices": 6,
+   "winning": 1
+  },
+  {
+   "id": "d7",
+   "layout": [
+    "##W.BB##",
+    "#WWBBBB#",
+    "WWBWWBBB",
+    "WBWWWWWW",
+    "BWWBWB..",
+    "BBWWWWWW",
+    "#BW...W#",
+    "##....##"
+   ],
+   "empties": 10,
+   "best": 6,
+   "choices": 7,
+   "winning": 2
+  },
+  {
+   "id": "d8",
+   "layout": [
+    ".WWW.B..",
+    "W.WWBBBW",
+    "WW#WB#BW",
+    "WWWBWBBW",
+    "WWBWWWBW",
+    "WW#WB#WW",
+    ".BBBWB.W",
+    "..BBBBB."
+   ],
+   "empties": 10,
+   "best": 40,
+   "choices": 3,
+   "winning": 2
+  },
+  {
+   "id": "d9",
+   "layout": [
+    "BBBBBBWB",
+    "W.BBBBWB",
+    "WWBBBBWB",
+    "W.WBBB.B",
+    "BBBBWBBB",
+    "..BWBBBB",
+    ".BWB.B.B",
+    "BBBBBBBB"
+   ],
+   "empties": 8,
+   "best": 2,
+   "choices": 3,
+   "winning": 2
+  },
+  {
+   "id": "d10",
+   "layout": [
+    "BBBBBBBB",
+    "B.B.BW.W",
+    "BWBBBWWW",
+    "BBWBBW.W",
+    "BWBBWBBW",
+    "B.WBBBBW",
+    "..BBBWBW",
+    "WWWWWWWW"
+   ],
+   "empties": 7,
+   "best": 2,
+   "choices": 5,
+   "winning": 1
+  },
+  {
+   "id": "d11",
+   "layout": [
+    ".BBBBBB.",
+    "B.BWWWW.",
+    "BW#BB#BB",
+    "BBWBBBBB",
+    "BWBWWBBB",
+    "WB#WW#BB",
+    ".WBWWB.B",
+    "..BBBB.."
+   ],
+   "empties": 10,
+   "best": 9,
+   "choices": 4,
+   "winning": 1
+  },
+  {
+   "id": "d12",
+   "layout": [
+    ".BBBBB..",
+    "BWWWWW..",
+    "BW#BW#WB",
+    "BWBWBBBW",
+    "BBWWWBBW",
+    "BW#BW#BB",
+    ".WWWWBW.",
+    ".BBBBB.."
+   ],
+   "empties": 10,
+   "best": 26,
+   "choices": 5,
+   "winning": 2
+  },
+  {
+   "id": "d13",
+   "layout": [
+    "..WWWWW.",
+    "..WBBBB.",
+    "WW#BW#BB",
+    "BBBWBBB.",
+    "BWWBBBWW",
+    "WW#BB#WW",
+    ".WWWWWWW",
+    ".BBBBBB."
+   ],
+   "empties": 10,
+   "best": 14,
+   "choices": 4,
+   "winning": 1
+  },
+  {
+   "id": "d14",
+   "layout": [
+    "BBBBBB.B",
+    "BBBW.W.B",
+    "BWWWWBWB",
+    "BWBBBBWB",
+    "WWBWBB.B",
+    "W.BBBBBB",
+    "WB.BBB.B",
+    "B.BBBBBB"
+   ],
+   "empties": 8,
+   "best": 16,
+   "choices": 3,
+   "winning": 2
+  },
+  {
+   "id": "d15",
+   "layout": [
+    "##BBWB##",
+    "#BBW.BB#",
+    "WWWWBBWW",
+    "WWBBWB..",
+    "W.BBBW..",
+    "WWWBWB..",
+    "#BBBB.B#",
+    "##BB.B##"
+   ],
+   "empties": 10,
+   "best": 4,
+   "choices": 7,
+   "winning": 2
+  },
+  {
+   "id": "d16",
+   "layout": [
+    "..W.BBB.",
+    "BWWWWWW.",
+    "BW#BW#WW",
+    "BWBBBWBB",
+    "BWBWWBBB",
+    "BW#WW#BW",
+    "BWWBBBB.",
+    "..BWWB.."
+   ],
+   "empties": 10,
+   "best": 6,
+   "choices": 4,
+   "winning": 1
+  },
+  {
+   "id": "d17",
+   "layout": [
+    "##.WWW##",
+    "#B.W.WB#",
+    ".WWWWWWW",
+    "..WWBW.W",
+    ".WBWBBWW",
+    "W.BWBWBW",
+    "#WWB.BB#",
+    "##WWBB##"
+   ],
+   "empties": 10,
+   "best": 12,
+   "choices": 7,
+   "winning": 1
+  },
+  {
+   "id": "d18",
+   "layout": [
+    "##...B##",
+    "#BW..BB#",
+    ".BWWWWWW",
+    "BBWBBWW.",
+    ".BWBWWB.",
+    "WWBWWBBB",
+    "#BWB.BB#",
+    "##WBBB##"
+   ],
+   "empties": 10,
+   "best": 20,
+   "choices": 7,
+   "winning": 2
+  },
+  {
+   "id": "d19",
+   "layout": [
+    ".#BBBB#.",
+    "#.BWBBB#",
+    "WBWWWBBW",
+    "WWBWBWBW",
+    "WBBWWBBW",
+    "B..WWWBW",
+    "#.WWWWB#",
+    ".#BBBW#B"
+   ],
+   "empties": 7,
+   "best": 5,
+   "choices": 4,
+   "winning": 2
+  },
+  {
+   "id": "d20",
+   "layout": [
+    "WWWWW.B.",
+    "..BWWWW.",
+    "BB#BW#WW",
+    "BBBBWWWW",
+    "BBBBWWWW",
+    "BB#WB#WW",
+    "BBBBBB.W",
+    ".W.BWB.."
+   ],
+   "empties": 10,
+   "best": 14,
+   "choices": 3,
+   "winning": 1
+  },
+  {
+   "id": "d21",
+   "layout": [
+    ".BBBBBB.",
+    "..BWWW..",
+    "WW#BW#WW",
+    "BBBBWWWW",
+    "WWWWWWWW",
+    "WW#BW#WW",
+    ".WWWWB.W",
+    ".BBBBBB."
+   ],
+   "empties": 10,
+   "best": 10,
+   "choices": 5,
+   "winning": 1
+  },
+  {
+   "id": "d22",
+   "layout": [
+    "WWWWWWW.",
+    "WWWWWW..",
+    "WWWWWW..",
+    "W.WWWWWB",
+    "WWWWBWBB",
+    "WWWBWBBB",
+    "WWBW.BBB",
+    "WBBBBBBB"
+   ],
+   "empties": 7,
+   "best": 8,
+   "choices": 4,
+   "winning": 2
+  },
+  {
+   "id": "d23",
+   "layout": [
+    "..BBBB..",
+    "WBBWBB..",
+    "WB#BB#BW",
+    "WBWBWBWB",
+    "WBBWBWWB",
+    "WB#BW#WW",
+    ".WWWWW..",
+    "WWWWWWW."
+   ],
+   "empties": 10,
+   "best": 8,
+   "choices": 3,
+   "winning": 1
+  },
+  {
+   "id": "d24",
+   "layout": [
+    "W#BBBB#W",
+    "#WWWBBB#",
+    "WWWWWBBB",
+    "WWBWWBBB",
+    "WBWBWBBB",
+    "B...BBBB",
+    "#...BBB#",
+    ".#WWWB#W"
+   ],
+   "empties": 7,
+   "best": 12,
+   "choices": 3,
+   "winning": 1
+  },
+  {
+   "id": "d25",
+   "layout": [
+    "##W..B##",
+    "#BWWB.W#",
+    "BBBBWWWW",
+    ".BBWWW.W",
+    "BBBWW.BW",
+    "BBBWWBBB",
+    "#BB.B.B#",
+    "##B..B##"
+   ],
+   "empties": 10,
+   "best": 4,
+   "choices": 7,
+   "winning": 1
+  },
+  {
+   "id": "d26",
+   "layout": [
+    ".WWW.W..",
+    "..WWWB.W",
+    "BW#WB#.W",
+    "WWWWBWWW",
+    "WWBWBBWW",
+    "WW#WB#BW",
+    "W.WWBBBW",
+    "W.BWWWWW"
+   ],
+   "empties": 10,
+   "best": 10,
+   "choices": 6,
+   "winning": 2
+  },
+  {
+   "id": "d27",
+   "layout": [
+    "##B..B##",
+    "#.B.BBB#",
+    "BWBBBBBB",
+    "WWBBBWW.",
+    "WWBWBWWB",
+    "BBWWWWWW",
+    "#BWW..W#",
+    "##...W##"
+   ],
+   "empties": 10,
+   "best": 2,
+   "choices": 6,
+   "winning": 1
+  },
+  {
+   "id": "d28",
+   "layout": [
+    "..BBBBB.",
+    "...WWWWB",
+    "BB#WW#WB",
+    "BWWWWWWB",
+    "BBBBBWWB",
+    "BB#WW#BB",
+    "B.WWBW.B",
+    ".WWWWWW."
+   ],
+   "empties": 10,
+   "best": 10,
+   "choices": 3,
+   "winning": 1
+  },
+  {
+   "id": "d29",
+   "layout": [
+    ".B.WW.B.",
+    "..WWWWWW",
+    "WW#WW#WW",
+    "WBBWBWBW",
+    "WBWWWWWW",
+    "WB#WW#WW",
+    "WBBBWW.W",
+    "..WWWWW."
+   ],
+   "empties": 10,
+   "best": 16,
+   "choices": 4,
+   "winning": 1
+  },
+  {
+   "id": "d30",
+   "layout": [
+    "..WBWWWW",
+    "..BBWBBW",
+    "W.#WW#WW",
+    "BBWBBWWW",
+    "WWBBBWWW",
+    "WB#WB#WW",
+    "BWWBB..W",
+    ".WWWBW.."
+   ],
+   "empties": 10,
+   "best": 12,
+   "choices": 6,
+   "winning": 1
+  },
+  {
+   "id": "d31",
+   "layout": [
+    "..WWWWW.",
+    ".BWBWW.W",
+    "BW#WW#WW",
+    "BBWWWWWW",
+    "BWBBWBW.",
+    "BW#BB#BW",
+    "B.WWBB.W",
+    "..WWWWWW"
+   ],
+   "empties": 10,
+   "best": 12,
+   "choices": 6,
+   "winning": 1
+  },
+  {
+   "id": "d32",
+   "layout": [
+    ".BBBBBB.",
+    ".WWWWB.B",
+    ".W#BB#BB",
+    "WWWBBBWB",
+    "WWWWBWBB",
+    "WW#BW#BB",
+    "W.WWBBB.",
+    "..WWWWW."
+   ],
+   "empties": 10,
+   "best": 7,
+   "choices": 4,
+   "winning": 2
+  },
+  {
+   "id": "d33",
+   "layout": [
+    "BWWWWWWB",
+    "B..B.BBB",
+    "BWBBBBWB",
+    "BWBWWWWW",
+    "BBBBBB.B",
+    "BWBBBB..",
+    "WW.BBBB.",
+    "BWBBBBBB"
+   ],
+   "empties": 8,
+   "best": 8,
+   "choices": 4,
+   "winning": 2
+  },
+  {
+   "id": "d34",
+   "layout": [
+    "##BWWW##",
+    "#BW.WWB#",
+    "BWBWWWBB",
+    "WWBWWWB.",
+    "WWWWWWW.",
+    "BWWWWW..",
+    "#BB..WB#",
+    "##B...##"
+   ],
+   "empties": 10,
+   "best": 22,
+   "choices": 4,
+   "winning": 1
+  },
+  {
+   "id": "d35",
+   "layout": [
+    "W#WWWB#.",
+    "#WBBBW.#",
+    "BBWBWWWB",
+    "BBBWWW.B",
+    "BBBWWWBB",
+    "BBWBWW.B",
+    "#WBWW..#",
+    "W#WWWB#."
+   ],
+   "empties": 7,
+   "best": 10,
+   "choices": 4,
+   "winning": 2
+  },
+  {
+   "id": "d36",
+   "layout": [
+    "##.BBB##",
+    "#B..BBW#",
+    "W.BBWBWW",
+    ".WWWWWWW",
+    "BBWWWBWB",
+    "BBBWBWBB",
+    "#B..WWB#",
+    "##...W##"
+   ],
+   "empties": 10,
+   "best": 2,
+   "choices": 4,
+   "winning": 2
+  },
+  {
+   "id": "d37",
+   "layout": [
+    "..WBBWWW",
+    "..BBBWWW",
+    "..#BW#WW",
+    "BBBBBBWW",
+    "BWBWBWWW",
+    "BW#BB#WW",
+    "B.WBBW.W",
+    "BBBBB.W."
+   ],
+   "empties": 10,
+   "best": 8,
+   "choices": 3,
+   "winning": 2
+  },
+  {
+   "id": "d38",
+   "layout": [
+    "BBBBBBB.",
+    "BBBBBB..",
+    "BW#WB#BB",
+    "BWWWWWBB",
+    "BWBBWWW.",
+    "BW#WB#WW",
+    "BWWWBB..",
+    ".WWW.B.."
+   ],
+   "empties": 10,
+   "best": 19,
+   "choices": 3,
+   "winning": 2
+  },
+  {
+   "id": "d39",
+   "layout": [
+    "##BBBB##",
+    "#WWWW.B#",
+    "WWWWWW.B",
+    "WWBBWW..",
+    "WWWBWW..",
+    "WWWWWW..",
+    "#WWWW..#",
+    "##WBBB##"
+   ],
+   "empties": 10,
+   "best": 4,
+   "choices": 5,
+   "winning": 2
+  },
+  {
+   "id": "d40",
+   "layout": [
+    "##W..B##",
+    "#WW..BB#",
+    "WWWWWBBB",
+    ".WWWWBB.",
+    "..WBWWB.",
+    "BBBWBWWB",
+    "#BBBWWW#",
+    "##B.WW##"
+   ],
+   "empties": 10,
+   "best": 2,
+   "choices": 5,
+   "winning": 1
+  },
+  {
+   "id": "d41",
+   "layout": [
+    "..WBBW..",
+    "W.WBWWW.",
+    "WW#BB#WW",
+    "WBWBBBWW",
+    "WWBWBWWW",
+    "WW#BW#WW",
+    "W.BWBB.W",
+    ".BBBBBB."
+   ],
+   "empties": 10,
+   "best": 20,
+   "choices": 5,
+   "winning": 2
+  },
+  {
+   "id": "d42",
+   "layout": [
+    ".BBB.WB.",
+    "B.BBWB.W",
+    ".B#WB#WW",
+    "WBWBBBWW",
+    "WWBWWWBW",
+    "WB#WW#WW",
+    "WBBWWW.W",
+    ".B.WWWW."
+   ],
+   "empties": 10,
+   "best": 25,
+   "choices": 3,
+   "winning": 1
+  },
+  {
+   "id": "d43",
+   "layout": [
+    ".WWW.B..",
+    "W.WWBB.W",
+    "WB#WB#WW",
+    "WBBWWWWW",
+    "WBWBWBBW",
+    "WW#BB#BW",
+    "W.WBBB.W",
+    "..WBBBBW"
+   ],
+   "empties": 10,
+   "best": 13,
+   "choices": 4,
+   "winning": 2
+  },
+  {
+   "id": "d44",
+   "layout": [
+    "..WWWWW.",
+    "B..BBBBW",
+    "BB#BW#BW",
+    "BBWWWWBW",
+    "BBWWWBBW",
+    "BW#BB#WW",
+    "W.WWBW..",
+    ".WWWWWW."
+   ],
+   "empties": 10,
+   "best": 37,
+   "choices": 4,
+   "winning": 1
+  },
+  {
+   "id": "d45",
+   "layout": [
+    ".WWWWW..",
+    "WBBBWW..",
+    "WB#WW#WW",
+    "WBBWBBBW",
+    "WBWBWWBW",
+    "WW#BB#BW",
+    "W.BBBBBW",
+    "..BBBB.."
+   ],
+   "empties": 10,
+   "best": 29,
+   "choices": 3,
+   "winning": 2
+  },
+  {
+   "id": "d46",
+   "layout": [
+    "##B..B##",
+    "#BBBBBB#",
+    "BWWBWWW.",
+    "B.BBWWW.",
+    "BBBWBW..",
+    "BBBBWWWW",
+    "#WBW.WW#",
+    "##W..W##"
+   ],
+   "empties": 10,
+   "best": 22,
+   "choices": 8,
+   "winning": 2
+  },
+  {
+   "id": "d47",
+   "layout": [
+    "B#BBBB#.",
+    "#BBBWB.#",
+    "WWB.WBWB",
+    "WWBWBBWW",
+    "WWWBWWBW",
+    "WWW.WWBW",
+    "#.BW.WW#",
+    ".#BBBW#W"
+   ],
+   "empties": 7,
+   "best": 4,
+   "choices": 5,
+   "winning": 1
+  },
+  {
+   "id": "d48",
+   "layout": [
+    "##BBW.##",
+    "#BBBW.W#",
+    "WWWWWW.W",
+    ".WWBWB.W",
+    ".WWBWWWW",
+    "WWWBBBWW",
+    "#W..BBB#",
+    "##..BB##"
+   ],
+   "empties": 10,
+   "best": 2,
+   "choices": 6,
+   "winning": 1
+  },
+  {
+   "id": "d49",
+   "layout": [
+    "..BWWBBB",
+    "..WWBBBB",
+    "WW#WB#BB",
+    "BWBWWBBB",
+    ".BWWBBBB",
+    "BB#WW#BB",
+    "..BWWW.B",
+    "..BWWWWW"
+   ],
+   "empties": 10,
+   "best": 12,
+   "choices": 4,
+   "winning": 1
+  },
+  {
+   "id": "d50",
+   "layout": [
+    "##B.BB##",
+    "#B.BBBB#",
+    "..BWBWWW",
+    "..WBBB.W",
+    "..BWBBWW",
+    "WWBBWWWW",
+    "#BB.WBB#",
+    "##BWBB##"
+   ],
+   "empties": 10,
+   "best": 4,
+   "choices": 7,
+   "winning": 2
+  },
+  {
+   "id": "d51",
+   "layout": [
+    "BBBBBBBB",
+    "BWWWWWWB",
+    "WWWBW..B",
+    "WWBBWWWB",
+    "WWWBWW.B",
+    "WWWWWWWB",
+    "WWWBW..B",
+    "WWWWWW.."
+   ],
+   "empties": 7,
+   "best": 10,
+   "choices": 5,
+   "winning": 2
+  },
+  {
+   "id": "d52",
+   "layout": [
+    "BWWWWWWW",
+    "BBWWWW.W",
+    "BBBWBWBW",
+    "BBBBWWWW",
+    "BBBWWWB.",
+    "BBBBW..B",
+    "BBB.W...",
+    "BBBBBBBB"
+   ],
+   "empties": 8,
+   "best": 16,
+   "choices": 3,
+   "winning": 2
+  },
+  {
+   "id": "d53",
+   "layout": [
+    ".WWW.B..",
+    ".BBBBB.W",
+    "WW#BB#WB",
+    "WWBBBWB.",
+    "WWWWWBBW",
+    "WW#WW#BW",
+    "WWWWWWBW",
+    ".BBBB.W."
+   ],
+   "empties": 10,
+   "best": 12,
+   "choices": 4,
+   "winning": 1
+  },
+  {
+   "id": "d54",
+   "layout": [
+    "##B..B##",
+    "#BB.BBW#",
+    "BBBBWBWW",
+    ".BWWWB..",
+    ".BWBBBW.",
+    "BWWBWBW.",
+    "#BBBBBB#",
+    "##BB.B##"
+   ],
+   "empties": 10,
+   "best": 2,
+   "choices": 6,
+   "winning": 1
+  },
+  {
+   "id": "d55",
+   "layout": [
+    "..WWWWW.",
+    "BWBBBW.B",
+    "BB#BW#BB",
+    "BWBBBBBB",
+    "BBWBWBBB",
+    "BB#WB#BB",
+    ".BBBWB..",
+    ".W.BBWW."
+   ],
+   "empties": 10,
+   "best": 33,
+   "choices": 3,
+   "winning": 1
+  },
+  {
+   "id": "d56",
+   "layout": [
+    ".BBBBBBB",
+    "B.BWB.BB",
+    "B.BBWWWB",
+    "BWBWBWWB",
+    "BBWWWB.B",
+    "BWBBBBBB",
+    "WWW..BBW",
+    "BBB.BBBB"
+   ],
+   "empties": 8,
+   "best": 6,
+   "choices": 4,
+   "winning": 1
+  },
+  {
+   "id": "d57",
+   "layout": [
+    "..BBBB..",
+    "BWWWWWW.",
+    "BB#BW#WB",
+    "BWBWWBWB",
+    "BBWBWBWB",
+    "BB#WB#WB",
+    ".BBBBBWB",
+    "..BWWB.."
+   ],
+   "empties": 10,
+   "best": 28,
+   "choices": 3,
+   "winning": 2
+  },
+  {
+   "id": "d58",
+   "layout": [
+    "..BBBBB.",
+    ".WWWWB.W",
+    "BB#WB#WW",
+    "BBWBBWBW",
+    "BBBBBBBW",
+    "BB#WB#WW",
+    "B.WWWW..",
+    ".WWWWWW."
+   ],
+   "empties": 10,
+   "best": 19,
+   "choices": 5,
+   "winning": 2
+  },
+  {
+   "id": "d59",
+   "layout": [
+    "##BW.W##",
+    "#BWW.WB#",
+    "BWBWWBWW",
+    "WWWWWW.W",
+    "WWBBBW.W",
+    "WWWWWWW.",
+    "#WWW..B#",
+    "##W...##"
+   ],
+   "empties": 10,
+   "best": 2,
+   "choices": 7,
+   "winning": 1
+  },
+  {
+   "id": "d60",
+   "layout": [
+    "..WBBW..",
+    ".WBBBB..",
+    "BW#WB#BW",
+    "BWWBBBBB",
+    "BWBBWBBW",
+    "BW#WW#BW",
+    "BWWWWWB.",
+    ".WWWWWW."
+   ],
+   "empties": 10,
+   "best": 7,
+   "choices": 5,
+   "winning": 1
+  }
+ ]
+}

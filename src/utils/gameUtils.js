@@ -10,6 +10,8 @@ export const BOARD_SIZE = 8;
 export const EMPTY = null;
 export const BLACK = 'black';
 export const WHITE = 'white';
+// 岩石格：不能落子，也會截斷夾擊連線（CrazyGames 版的特殊格）
+export const ROCK = 'rock';
 
 // 方向數組：上、右上、右、右下、下、左下、左、左上
 const DIRECTIONS = [
@@ -112,15 +114,16 @@ export function isValidMove(board, row, col, currentPlayer) {
     
     // 尋找自己的棋子
     while (isValidPosition(r, c)) {
-      if (board[r][c] === EMPTY) {
-        break;
-      }
-      
       if (board[r][c] === currentPlayer) {
         // 找到自己的棋子，說明這個方向可以形成夾擊
         return true;
       }
-      
+
+      // 空位與岩石格（CrazyGames 版特殊格）都會截斷這個方向
+      if (board[r][c] !== opponent) {
+        break;
+      }
+
       // 繼續在該方向前進
       r += dir.row;
       c += dir.col;
@@ -172,12 +175,6 @@ export function makeMove(board, row, col, currentPlayer) {
     
     // 尋找自己的棋子
     while (isValidPosition(r, c)) {
-      if (newBoard[r][c] === EMPTY) {
-        // 遇到空位，這個方向不需要翻轉
-        flips.length = 0;
-        break;
-      }
-      
       if (newBoard[r][c] === currentPlayer) {
         // 找到自己的棋子，翻轉中間所有對手的棋子
         for (const flip of flips) {
@@ -185,7 +182,12 @@ export function makeMove(board, row, col, currentPlayer) {
         }
         break;
       }
-      
+
+      // 遇到空位或岩石格，這個方向不需要翻轉
+      if (newBoard[r][c] !== opponent) {
+        break;
+      }
+
       // 記錄可能需要翻轉的棋子
       flips.push({ row: r, col: c });
       
