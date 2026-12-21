@@ -5,7 +5,7 @@
 | 欄位 | 內容 |
 |---|---|
 | Game name | Glimmer Flip |
-| Upload | `crazygames/glimmer-flip/glimmer-flip-crazygames.zip`（HTML5，index.html 在根目錄；5 個檔、解壓 0.2 MB；第一次 gameplay start 前下載 203 KB／4 個請求） |
+| Upload | `crazygames/glimmer-flip/glimmer-flip-crazygames.zip`（HTML5，index.html 在根目錄；20 個檔、解壓 0.9 MB；第一次 gameplay start 前下載 456 KB／6 個請求，見 `test/10-initial-download.png`） |
 | Category | Board（備選 Puzzle） |
 | Tags | `board`, `strategy`, `puzzle`, `logic`, `ai`, `classic`, `brain`, `mobile` |
 | Orientation | Landscape（直向手機也可玩） |
@@ -45,3 +45,6 @@ Glimmer Flip is a cozy flip-the-stones strategy game. Place a Sun stone so that 
 | 明天回來 | 每日謎題（+2★）與 3 項每日目標（各 +1★），每天換一題 | 每天有新內容與固定獎勵 |
 | 明天回來 | 連續天數 streak 顯示在首頁 | 中斷就歸零，形成每天打開的習慣 |
 | 收集 | 預設之外的 6 套棋子造型靠累積星數解鎖，首頁顯示「下一套還差幾星」進度條 | 星數有用途，進度條給明確的下一個目標 |
+| 第一印象 | 首頁、封面用同一張森林流光插畫，標題與翻面中的日月棋子同框 | 縮圖一眼看出是翻棋，點進來的畫面和封面一致 |
+| 想打下一個 | 12 位對手各有原創頭像，天梯上未解鎖的顯示暗色剪影加鎖 | 看得到下一位長什麼樣，給「解鎖它」的動機 |
+| 下子手感 | 落子壓扁回彈加漣漪、翻面依距離依序翻轉、搶角有光環火花與「Corner!」字樣，全部配即時合成音效 | 每一步都有回饋，搶角這種關鍵手有獎勵感；系統開啟減少動態時改為靜態顯示 |

@@ -5,7 +5,7 @@ import {
 import { parseLayout, layoutOf, ARENAS } from '../engine/boards.js';
 import { solveMoves, solveScore, bestMove } from '../engine/solver.js';
 import {
-  startMatch, playMove, undoMove, rivalMove, hintMove, scoreOf, cornersOwned, PLAYER, RIVAL,
+  startMatch, playMove, undoMove, rivalMove, hintMove, scoreOf, cornersOwned, isCorner, PLAYER, RIVAL,
 } from '../engine/match.js';
 import PUZZLES from '../content/puzzles.json';
 
@@ -150,5 +150,13 @@ describe('puzzles.json', () => {
       expect(p.winning).toBeGreaterThanOrEqual(1);
       expect(p.winning).toBeLessThanOrEqual(2);
     }
+  });
+});
+
+describe('isCorner', () => {
+  it('matches only the four corner cells of the board', () => {
+    const corners = [];
+    for (let r = 0; r < 8; r += 1) for (let c = 0; c < 8; c += 1) if (isCorner(r, c, 8)) corners.push(`${r},${c}`);
+    expect(corners).toEqual(['0,0', '0,7', '7,0', '7,7']);
   });
 });

@@ -16,6 +16,19 @@ const CJK = /[\u4e00-\u9fff]/;
 const MB = 1024 * 1024;
 const { check, results } = makeChecker(SLUG);
 
+/** Screenshots a table of every request made before the first gameplay start. */
+async function shootDownloadTable(requests, dl) {
+  const kb = (b) => (b / 1024).toFixed(1);
+  const rows = requests.map((n) => `<tr><td>${n.url.replace(/^https?:\/\/[^/]+/, '').slice(0, 70)}</td><td>${kb(n.bytes)} KB</td></tr>`).join('');
+  const sheet = await browser.newPage({ viewport: { width: 900, height: 400 } });
+  await sheet.setContent(`<style>body{font:14px system-ui;margin:20px}td{padding:4px 12px;border-bottom:1px solid #ddd}td:last-child{text-align:right}</style>
+    <h3>Initial download before the first gameplay start (${dl.atMs} ms)</h3>
+    <table>${rows}<tr><th>Game files (${dl.gameRequests} requests)</th><th>${kb(dl.gameBytes)} KB</th></tr>
+    <tr><th>CrazyGames SDK</th><th>${kb(dl.sdkBytes)} KB</th></tr></table>`);
+  await sheet.screenshot({ path: path.join(OUT, '10-initial-download.png'), fullPage: true });
+  await sheet.close();
+}
+
 const zip = unzipToTemp(ZIP);
 check('zip has index.html at its root', zip.hasRootIndex);
 check('zip within CrazyGames limits (<=1500 files, <=250 MB)', zip.fileCount <= 1500 && zip.bytes <= 250 * MB, `${zip.fileCount} files, ${(zip.bytes / 1024).toFixed(0)} KB`);
@@ -40,6 +53,7 @@ check('one click from the hub reaches the board', await page.getByTestId('board'
 check('gameplay start sent when the match opens', (await waitEvent(events, 'gameplay start')) >= 0);
 const dl = initialDownload(events, net);
 check('initial download before first gameplay start <= 20 MB', dl && dl.gameBytes <= 20 * MB, dl ? `${(dl.gameBytes / 1024).toFixed(0)} KB in ${dl.gameRequests} requests` : 'no gameplay start');
+if (dl) await shootDownloadTable(net.filter((n) => n.t <= dl.atMs), dl);
 check('tutorial shows inside the first match', await page.getByTestId('tutorial').isVisible());
 await page.screenshot({ path: path.join(OUT, '02-tutorial.png') });
 await page.getByTestId('btn-tutorial-skip').click();

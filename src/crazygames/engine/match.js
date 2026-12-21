@@ -28,7 +28,7 @@ function advance(board, mover) {
 
 export function startMatch(board) {
   const firstHasMove = getValidMoves(board, PLAYER).length > 0;
-  const state = { board, turn: PLAYER, history: [], lastMove: null, flipped: [], passed: null, over: false };
+  const state = { board, turn: PLAYER, history: [], ply: 0, lastMove: null, flipped: [], passed: null, over: false };
   if (firstHasMove) return state;
   return { ...state, ...advance(board, RIVAL) };
 }
@@ -41,7 +41,7 @@ function flippedCells(before, after, row, col) {
   return out;
 }
 
-/** Applies a move for whoever's turn it is. Illegal moves return the same state. */
+/** Applies a move for whoever's turn it is. Illegal moves return the same state. ply counts every board change. */
 export function playMove(state, row, col) {
   if (state.over || !state.turn) return state;
   const legal = getValidMoves(state.board, state.turn).some((m) => m.row === row && m.col === col);
@@ -52,6 +52,7 @@ export function playMove(state, row, col) {
     ...state,
     board,
     history,
+    ply: state.ply + 1,
     lastMove: { row, col, by: state.turn },
     flipped: flippedCells(state.board, board, row, col),
     ...advance(board, state.turn),
@@ -62,7 +63,7 @@ export function playMove(state, row, col) {
 export function undoMove(state) {
   if (!state.history.length || state.over) return state;
   const board = state.history[state.history.length - 1];
-  return { ...state, board, history: state.history.slice(0, -1), turn: PLAYER, lastMove: null, flipped: [], passed: null };
+  return { ...state, board, history: state.history.slice(0, -1), ply: state.ply + 1, turn: PLAYER, lastMove: null, flipped: [], passed: null };
 }
 
 /** Chooses the rival move: puzzles and late hell games are solved exactly. */
@@ -82,6 +83,11 @@ export function hintMove(board) {
 export function scoreOf(board) {
   const { black, white } = countPieces(board);
   return { mine: black, theirs: white };
+}
+
+export function isCorner(row, col, size) {
+  const n = size - 1;
+  return (row === 0 || row === n) && (col === 0 || col === n);
 }
 
 export function cornersOwned(board, color = PLAYER) {

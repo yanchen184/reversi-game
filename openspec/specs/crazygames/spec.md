@@ -33,3 +33,17 @@ rewarded 廣告 SHALL 只在玩家按 Hint 或 Undo 時播放，兩者共用 45 
 #### Scenario: 內容與進度（自動化測試）
 - **WHEN** 執行 `npx vitest run src/crazygames`
 - **THEN** 解謎答案與求解器一致、每日目標每天只給一次、解鎖順序正確、所有字串都有 en 與 zh
+
+### Requirement: 美術素材
+首頁背景、三張封面、12 位對手頭像與棋盤框 SHALL 使用 `crazygames/glimmer-flip/art-src/` 的插畫原圖，由 `python crazygames/tools/make_art.py` 轉成 `src/crazygames/assets/` 的 WebP 與 `crazygames/glimmer-flip/covers/` 的 PNG。頭像以 `<img loading="lazy">` 載入，缺圖時改顯示 emoji（`src/crazygames/ui/Avatar.jsx:9`）。
+
+#### Scenario: 首次下載（Playwright）
+- **WHEN** 執行 `node crazygames/glimmer-flip/test/verify.mjs`
+- **THEN** 第一次 gameplay start 前的遊戲檔案 ≤20 MB，只載入第一位對手的頭像，請求明細截圖存成 `crazygames/glimmer-flip/test/10-initial-download.png`
+
+### Requirement: 打擊感
+落子、翻面與搶角 SHALL 有動畫與 WebAudio 合成音效。翻面依與落子點的距離每格延遲 55ms（`src/crazygames/ui/BoardView.jsx:6`）。落在角落（`src/crazygames/engine/match.js:88`）時顯示光環與火花，玩家搶到角時加「Corner!」字樣（`src/crazygames/ui/BoardView.jsx:21`、`src/crazygames/ui/MatchScreen.jsx:73`、`src/crazygames/sound.js:101`）。系統開啟減少動態時關閉這些動畫（`src/crazygames/ui/cg.css:330`）。
+
+#### Scenario: 三環境對局（Playwright）
+- **WHEN** 執行 `node crazygames/glimmer-flip/test/browsers.mjs`
+- **THEN** Chrome 與 Edge 1440×900、Chrome 390×844 觸控各打完一局並贏下，對手頭像圖片載入成功、對局中出現搶角特效、無頁面錯誤；結果寫在 `crazygames/glimmer-flip/test/browsers.md`

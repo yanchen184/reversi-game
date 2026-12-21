@@ -1,6 +1,7 @@
 import { OPPONENTS, RANKS } from '../content/opponents.js';
 import { SKINS } from '../content/skins.js';
 import { t, pickText } from '../i18n.js';
+import Avatar from './Avatar.jsx';
 import {
   totalStars, unlockedIndex, nextOpponentIndex, unlockedPuzzleIndex, nextSkin, skinUnlocked, DAILY_GOALS,
 } from '../progress.js';
@@ -51,7 +52,7 @@ export function Hub({ progress, puzzleCount, onPlay, onDaily, onNavigate, onTogg
         <p className="cg-tagline">{t('tagline')}</p>
         <button type="button" className="cg-btn primary huge" data-testid="btn-play" onClick={onPlay}>
           ▶ {t('play')}
-          <span className="cg-play-sub">{next.avatar} {t('playNext', { name: pickText(next.name) })}</span>
+          <span className="cg-play-sub"><Avatar id={next.id} emoji={next.avatar} size="sm" /> {t('playNext', { name: pickText(next.name) })}</span>
         </button>
         <div className="cg-meta">
           <span data-testid="total-stars">★ {stars}</span>
@@ -117,7 +118,7 @@ export function LadderScreen({ progress, onPick, onBack }) {
                   title={locked ? t('beatToUnlock') : undefined}
                   onClick={() => onPick(i)}
                 >
-                  <span className="cg-avatar" aria-hidden="true">{locked ? '🔒' : o.avatar}</span>
+                  <Avatar id={o.id} emoji={o.avatar} locked={locked} />
                   <span className="cg-rival-card-name">{pickText(o.name)}</span>
                   {locked ? <span className="cg-small">{t('locked')}</span> : <Stars n={progress.ladder[o.id] || 0} />}
                 </button>
